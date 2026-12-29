@@ -1,0 +1,12 @@
+Third-Party Components
+
+This repository includes third-party components that are not licensed under
+the MITNC-1.1 license. Those components remain under their own licenses and
+copyright notices, including:
+
+- RT-Thread RTOS - Apache-2.0 (Copyright (c) RT-Thread Development Team)
+- STM32 firmware libraries and CMSIS - STMicroelectronics / ARM Limited terms
+
+The MITNC-1.1 license in the root LICENSE file applies only to original work
+authored by Hjerau Lee and does not override the terms of these third-party
+components. See the copyright and license headers in the relevant source files.
